@@ -3,7 +3,7 @@
 Projet du cours Cloud Integration / Cloud native (Master 1 MLSD, Université Paris Cité).
 Deux microservices REST qui se parlent, conteneurisés avec Docker et déployés avec Kubernetes.
 
-Auteur(s) : Abinaya Subramaniam, <binôme>
+Auteur(s) : Abinaya Subramaniam, Maxence Dufour
 
 ## 1. Objectif
 Une petite bibliothèque : un catalogue de livres (`livres`) et la gestion des emprunts (`emprunts`).
@@ -51,12 +51,7 @@ Kubernetes :
     kubectl apply -f k8s/livres-deployment.yaml -f k8s/livres-service.yaml
     minikube service livres --url
 
-## 5. Journal de travail et captures
-Mettre les captures dans `docs/captures/` et les citer ici.
 
-| Date | Ce qui a été fait | Capture |
-|---|---|---|
-|  |  |  |
 
 ## 6. Difficultés rencontrées
 - 
