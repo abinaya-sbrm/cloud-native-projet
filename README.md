@@ -1,4 +1,4 @@
-# cloud-native-projet — Bibliothèque en microservices
+# Bibliothèque en microservices
 
 Projet du cours Cloud Integration / Cloud native (Master 1 MLSD, Université Paris Cité).
 Deux microservices REST qui se parlent, conteneurisés avec Docker et déployés avec Kubernetes.
