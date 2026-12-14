@@ -57,4 +57,4 @@ Kubernetes :
 - 
 
 ## 7. Liens
-- Image Docker Hub : https://hub.docker.com/r/TON_IDENTIFIANT/livres-service
+- Image Docker Hub : 
